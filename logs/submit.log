@@ -1,0 +1,628 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T05:01:30+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T05:01:30+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001528 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001528 --output ./derivatives bash './code/run.sh' '.' '001528' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001528/draft/dandiset.yaml?versionId=BnvK_0Ff6dIx78YZfQnHsLg670bDntwr'"...
+2026-12-13T05:01:30+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001528 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B7515/sub-B7515_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B7514/sub-B7514_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B7532/sub-B7532_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B7514/sub-B7514_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B7515/sub-B7515_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B7532/sub-B7532_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B7616/sub-B7616_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8364/sub-B8364_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B7616/sub-B7616_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8364/sub-B8364_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8369/sub-B8369_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8370/sub-B8370_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8369/sub-B8369_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8429/sub-B8429_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8427/sub-B8427_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8370/sub-B8370_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8569/sub-B8569_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8427/sub-B8427_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8603/sub-B8603_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8569/sub-B8569_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8429/sub-B8429_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8612/sub-B8612_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8603/sub-B8603_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8630/sub-B8630_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8627/sub-B8627_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8612/sub-B8612_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8627/sub-B8627_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8677/sub-B8677_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8821/sub-B8821_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8630/sub-B8630_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8677/sub-B8677_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B9071/sub-B9071_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B9262/sub-B9262_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B9071/sub-B9071_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B9266/sub-B9266_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B8821/sub-B8821_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B9262/sub-B9262_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0176/sub-C0176_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B9266/sub-B9266_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B9962/sub-B9962_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-B9962/sub-B9962_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0177/sub-C0177_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0178/sub-C0178_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0178/sub-C0178_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0177/sub-C0177_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0180/sub-C0180_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0176/sub-C0176_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0180/sub-C0180_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0680/sub-C0680_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0679/sub-C0679_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0679/sub-C0679_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0925/sub-C0925_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0683/sub-C0683_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0680/sub-C0680_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0683/sub-C0683_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0925/sub-C0925_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0926/sub-C0926_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0932/sub-C0932_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0926/sub-C0926_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C1496/sub-C1496_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C1498/sub-C1498_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C1499/sub-C1499_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2450/sub-C2450_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C0932/sub-C0932_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2454/sub-C2454_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C1496/sub-C1496_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C1498/sub-C1498_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2450/sub-C2450_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C1499/sub-C1499_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2619/sub-C2619_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2618/sub-C2618_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2454/sub-C2454_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2618/sub-C2618_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2619/sub-C2619_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2658/sub-C2658_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2733/sub-C2733_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3015/sub-C3015_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2659/sub-C2659_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3015/sub-C3015_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C2733/sub-C2733_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3016/sub-C3016_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3016/sub-C3016_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3018/sub-C3018_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3017/sub-C3017_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3021/sub-C3021_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3018/sub-C3018_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3043/sub-C3043_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3017/sub-C3017_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3044/sub-C3044_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3043/sub-C3043_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3412/sub-C3412_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3021/sub-C3021_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3044/sub-C3044_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3163/sub-C3163_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3164/sub-C3164_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3412/sub-C3412_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3442/sub-C3442_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3443/sub-C3443_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3442/sub-C3442_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3565/sub-C3565_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3711/sub-C3711_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3710/sub-C3710_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3710/sub-C3710_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3443/sub-C3443_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3762/sub-C3762_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3760/sub-C3760_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3762/sub-C3762_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3711/sub-C3711_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3760/sub-C3760_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3798/sub-C3798_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C3798/sub-C3798_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4100/sub-C4100_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4101/sub-C4101_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4217/sub-C4217_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4218/sub-C4218_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4100/sub-C4100_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4251/sub-C4251_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4101/sub-C4101_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4218/sub-C4218_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4217/sub-C4217_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4279/sub-C4279_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4254/sub-C4254_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4280/sub-C4280_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4379/sub-C4379_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4280/sub-C4280_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4279/sub-C4279_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4254/sub-C4254_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4251/sub-C4251_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4407/sub-C4407_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4550/sub-C4550_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4551/sub-C4551_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4552/sub-C4552_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4551/sub-C4551_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4407/sub-C4407_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4379/sub-C4379_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4560/sub-C4560_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4552/sub-C4552_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4550/sub-C4550_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4561/sub-C4561_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4562/sub-C4562_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4562/sub-C4562_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4560/sub-C4560_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4561/sub-C4561_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4565/sub-C4565_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4608/sub-C4608_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4604/sub-C4604_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4604/sub-C4604_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4565/sub-C4565_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4615/sub-C4615_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4707/sub-C4707_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4647/sub-C4647_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4608/sub-C4608_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4647/sub-C4647_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4709/sub-C4709_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4615/sub-C4615_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4708/sub-C4708_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4708/sub-C4708_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4707/sub-C4707_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4794/sub-C4794_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4793/sub-C4793_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4795/sub-C4795_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4709/sub-C4709_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4794/sub-C4794_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4793/sub-C4793_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4795/sub-C4795_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4871/sub-C4871_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4875/sub-C4875_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4891/sub-C4891_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4875/sub-C4875_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4977/sub-C4977_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4871/sub-C4871_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4891/sub-C4891_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4977/sub-C4977_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4867/sub-C4867_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4978/sub-C4978_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5109/sub-C5109_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5008/sub-C5008_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5007/sub-C5007_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C4978/sub-C4978_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5109/sub-C5109_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5006/sub-C5006_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5112/sub-C5112_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5113/sub-C5113_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5367/sub-C5367_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5368/sub-C5368_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5903/sub-C5903_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5112/sub-C5112_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5113/sub-C5113_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5368/sub-C5368_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5367/sub-C5367_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5904/sub-C5904_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5904/sub-C5904_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5906/sub-C5906_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5903/sub-C5903_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5964/sub-C5964_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5906/sub-C5906_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5904/sub-C5904_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5904/sub-C5904_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5964/sub-C5964_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5964/sub-C5964_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5964/sub-C5964_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5966/sub-C5966_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5966/sub-C5966_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5992/sub-C5992_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5992/sub-C5992_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6299/sub-C6299_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6299/sub-C6299_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5966/sub-C5966_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C5966/sub-C5966_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6299/sub-C6299_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6455/sub-C6455_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6454/sub-C6454_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6299/sub-C6299_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6454/sub-C6454_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6609/sub-C6609_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6609/sub-C6609_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6612/sub-C6612_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6612/sub-C6612_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6455/sub-C6455_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6609/sub-C6609_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6609/sub-C6609_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6900/sub-C6900_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6901/sub-C6901_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6901/sub-C6901_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6901/sub-C6901_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6612/sub-C6612_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6612/sub-C6612_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6900/sub-C6900_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6902/sub-C6902_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7241/sub-C7241_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7241/sub-C7241_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6901/sub-C6901_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C6902/sub-C6902_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7242/sub-C7242_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7242/sub-C7242_ses-varying-durations-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7242/sub-C7242_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7241/sub-C7241_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7241/sub-C7241_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7244/sub-C7244_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7245/sub-C7245_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7248/sub-C7248_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7249/sub-C7249_ses-varying-durations-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7245/sub-C7245_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7244/sub-C7244_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7242/sub-C7242_ses-varying-frequencies-SNc.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8075/sub-C8075_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8077/sub-C8077_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7248/sub-C7248_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8075/sub-C8075_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C7249/sub-C7249_ses-varying-frequencies-DLS.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8298/sub-C8298_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8299/sub-C8299_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8301/sub-C8301_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C9338/sub-C9338_ses-varying-durations.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8077/sub-C8077_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8299/sub-C8299_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8298/sub-C8298_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C8301/sub-C8301_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C9338/sub-C9338_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C9339/sub-C9339_ses-varying-frequencies.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001528/sub-C9339/sub-C9339_ses-varying-durations.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 261)
+Registered 261 of 261 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001528 (--missing-file-content=stream, -J 8) ===
+2026-12-13 05:01:38,602 [    INFO] Validating 261 files
+2026-12-13 05:01:56,816 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:01:57,021 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:01:57,213 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:01:57,496 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:01:58,011 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:01:58,123 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:01:58,334 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:01:58,595 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:01:59,884 [    INFO] [1/261] sub-C4647/sub-C4647_ses-varying-durations.nwb: OK
+2026-12-13 05:02:01,952 [    INFO] [2/261] sub-C3412/sub-C3412_ses-varying-durations.nwb: OK
+2026-12-13 05:02:02,781 [    INFO] [3/261] sub-C0932/sub-C0932_ses-varying-durations.nwb: OK
+2026-12-13 05:02:02,846 [    INFO] [4/261] sub-B8603/sub-B8603_ses-varying-durations.nwb: OK
+2026-12-13 05:02:03,652 [    INFO] [5/261] sub-C4647/sub-C4647_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:04,273 [    INFO] [6/261] sub-C3412/sub-C3412_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:07,258 [    INFO] [7/261] sub-B8603/sub-B8603_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:08,015 [    INFO] [8/261] sub-C0932/sub-C0932_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:10,317 [    INFO] [9/261] sub-C4978/sub-C4978_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:18,512 [    INFO] [10/261] sub-C4978/sub-C4978_ses-varying-durations.nwb: OK
+2026-12-13 05:02:18,741 [    INFO] [11/261] sub-C4218/sub-C4218_ses-varying-durations.nwb: OK
+2026-12-13 05:02:20,301 [    INFO] [12/261] sub-C3710/sub-C3710_ses-varying-durations.nwb: OK
+2026-12-13 05:02:21,734 [    INFO] [13/261] sub-B8364/sub-B8364_ses-varying-durations.nwb: OK
+2026-12-13 05:02:24,059 [    INFO] [14/261] sub-C4218/sub-C4218_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:24,945 [    INFO] [15/261] sub-C3710/sub-C3710_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:25,775 [    INFO] [16/261] sub-C4709/sub-C4709_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:27,198 [    INFO] [17/261] sub-C4709/sub-C4709_ses-varying-durations.nwb: OK
+2026-12-13 05:02:27,905 [    INFO] [18/261] sub-B8364/sub-B8364_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:29,342 [    INFO] [19/261] sub-C2733/sub-C2733_ses-varying-durations.nwb: OK
+2026-12-13 05:02:32,517 [    INFO] [20/261] sub-C2733/sub-C2733_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:38,094 [    INFO] [21/261] sub-C6609/sub-C6609_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:02:38,968 [    INFO] [22/261] sub-C6609/sub-C6609_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:02:41,194 [    INFO] [23/261] sub-C6609/sub-C6609_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:02:41,354 [    INFO] [24/261] sub-C8077/sub-C8077_ses-varying-durations.nwb: OK
+2026-12-13 05:02:43,880 [    INFO] [25/261] sub-C4867/sub-C4867_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:44,301 [    INFO] [26/261] sub-C8077/sub-C8077_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:44,845 [    INFO] [27/261] sub-C6609/sub-C6609_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:02:45,735 [    INFO] [28/261] sub-C8301/sub-C8301_ses-varying-frequencies.nwb: OK
+2026-12-13 05:02:47,321 [    INFO] [29/261] sub-C4379/sub-C4379_ses-varying-durations.nwb: OK
+2026-12-13 05:02:47,379 [    INFO] [30/261] sub-C8301/sub-C8301_ses-varying-durations.nwb: OK
+2026-12-13 05:02:55,488 [    INFO] [31/261] sub-C5904/sub-C5904_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:02:56,667 [    INFO] [32/261] sub-C5904/sub-C5904_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:02:58,256 [    INFO] [33/261] sub-C4875/sub-C4875_ses-varying-durations.nwb: OK
+2026-12-13 05:02:59,932 [    INFO] [34/261] sub-C5904/sub-C5904_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:03:00,211 [    INFO] [35/261] sub-C4794/sub-C4794_ses-varying-durations.nwb: OK
+2026-12-13 05:03:00,841 [    INFO] [36/261] sub-C4379/sub-C4379_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:00,988 [    INFO] [37/261] sub-C5904/sub-C5904_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:03:02,530 [    INFO] [38/261] sub-C4875/sub-C4875_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:09,024 [    INFO] [39/261] sub-C4794/sub-C4794_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:11,265 [    INFO] [40/261] sub-C8075/sub-C8075_ses-varying-durations.nwb: OK
+2026-12-13 05:03:12,462 [    INFO] [41/261] sub-C3711/sub-C3711_ses-varying-durations.nwb: OK
+2026-12-13 05:03:13,524 [    INFO] [42/261] sub-C4891/sub-C4891_ses-varying-durations.nwb: OK
+2026-12-13 05:03:16,845 [    INFO] [43/261] sub-C4891/sub-C4891_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:17,359 [    INFO] [44/261] sub-C8075/sub-C8075_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:17,843 [    INFO] [45/261] sub-C3711/sub-C3711_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:19,588 [    INFO] [46/261] sub-B9962/sub-B9962_ses-varying-durations.nwb: OK
+2026-12-13 05:03:23,837 [    INFO] [47/261] sub-C0180/sub-C0180_ses-varying-durations.nwb: OK
+2026-12-13 05:03:24,311 [    INFO] [48/261] sub-B9962/sub-B9962_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:28,726 [    INFO] [49/261] sub-C5903/sub-C5903_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:03:30,325 [    INFO] [50/261] sub-B8427/sub-B8427_ses-varying-durations.nwb: OK
+2026-12-13 05:03:31,017 [    INFO] [51/261] sub-C0180/sub-C0180_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:33,758 [    INFO] [52/261] sub-C5903/sub-C5903_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:03:34,028 [    INFO] [53/261] sub-C3442/sub-C3442_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:35,845 [    INFO] [54/261] sub-C3442/sub-C3442_ses-varying-durations.nwb: OK
+2026-12-13 05:03:37,690 [    INFO] [55/261] sub-C3798/sub-C3798_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:38,446 [    INFO] [56/261] sub-B8427/sub-B8427_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:39,148 [    INFO] [57/261] sub-C3798/sub-C3798_ses-varying-durations.nwb: OK
+2026-12-13 05:03:40,147 [    INFO] [58/261] sub-C0178/sub-C0178_ses-varying-durations.nwb: OK
+2026-12-13 05:03:50,835 [    INFO] [59/261] sub-C3443/sub-C3443_ses-varying-durations.nwb: OK
+2026-12-13 05:03:51,478 [    INFO] [60/261] sub-C4707/sub-C4707_ses-varying-durations.nwb: OK
+2026-12-13 05:03:52,986 [    INFO] [61/261] sub-B9262/sub-B9262_ses-varying-durations.nwb: OK
+2026-12-13 05:03:54,917 [    INFO] [62/261] sub-C4707/sub-C4707_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:55,570 [    INFO] [63/261] sub-C7242/sub-C7242_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:03:55,871 [    INFO] [64/261] sub-C3443/sub-C3443_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:56,966 [    INFO] [65/261] sub-B9262/sub-B9262_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:57,266 [    INFO] [66/261] sub-C0178/sub-C0178_ses-varying-frequencies.nwb: OK
+2026-12-13 05:03:59,027 [    INFO] [67/261] sub-C7242/sub-C7242_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:04:08,198 [    INFO] [68/261] sub-C7242/sub-C7242_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:04:10,178 [    INFO] [69/261] sub-C7241/sub-C7241_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:04:11,254 [    INFO] [70/261] sub-C7241/sub-C7241_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:04:12,059 [    INFO] [71/261] sub-B9071/sub-B9071_ses-varying-durations.nwb: OK
+2026-12-13 05:04:12,202 [    INFO] [72/261] sub-C7241/sub-C7241_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:04:13,675 [    INFO] [73/261] sub-C7242/sub-C7242_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:04:14,507 [    INFO] [74/261] sub-C7241/sub-C7241_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:04:15,876 [    INFO] [75/261] sub-B9071/sub-B9071_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:17,558 [    INFO] [76/261] sub-B7515/sub-B7515_ses-varying-durations.nwb: OK
+2026-12-13 05:04:25,840 [    INFO] [77/261] sub-C0680/sub-C0680_ses-varying-durations.nwb: OK
+2026-12-13 05:04:26,987 [    INFO] [78/261] sub-C1498/sub-C1498_ses-varying-durations.nwb: OK
+2026-12-13 05:04:28,295 [    INFO] [79/261] sub-B7515/sub-B7515_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:31,949 [    INFO] [80/261] sub-C2659/sub-C2659_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:32,766 [    INFO] [81/261] sub-C3164/sub-C3164_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:33,158 [    INFO] [82/261] sub-C4604/sub-C4604_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:33,186 [    INFO] [83/261] sub-C0680/sub-C0680_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:35,352 [    INFO] [84/261] sub-C1498/sub-C1498_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:35,484 [    INFO] [85/261] sub-C4604/sub-C4604_ses-varying-durations.nwb: OK
+2026-12-13 05:04:40,054 [    INFO] [86/261] sub-C4552/sub-C4552_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:44,127 [    INFO] [87/261] sub-C4552/sub-C4552_ses-varying-durations.nwb: OK
+2026-12-13 05:04:45,854 [    INFO] [88/261] sub-C0926/sub-C0926_ses-varying-durations.nwb: OK
+2026-12-13 05:04:47,270 [    INFO] [89/261] sub-C3044/sub-C3044_ses-varying-durations.nwb: OK
+2026-12-13 05:04:47,631 [    INFO] [90/261] sub-C5109/sub-C5109_ses-varying-durations.nwb: OK
+2026-12-13 05:04:51,164 [    INFO] [91/261] sub-C5109/sub-C5109_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:51,502 [    INFO] [92/261] sub-C3044/sub-C3044_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:52,507 [    INFO] [93/261] sub-C0926/sub-C0926_ses-varying-frequencies.nwb: OK
+2026-12-13 05:04:54,529 [    INFO] [94/261] sub-C1499/sub-C1499_ses-varying-durations.nwb: OK
+2026-12-13 05:04:59,411 [    INFO] [95/261] sub-C1499/sub-C1499_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:00,596 [    INFO] [96/261] sub-B8630/sub-B8630_ses-varying-durations.nwb: OK
+2026-12-13 05:05:05,945 [    INFO] [97/261] sub-B8630/sub-B8630_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:06,728 [    INFO] [98/261] sub-C4793/sub-C4793_ses-varying-durations.nwb: OK
+2026-12-13 05:05:07,202 [    INFO] [99/261] sub-B8821/sub-B8821_ses-varying-durations.nwb: OK
+2026-12-13 05:05:07,698 [    INFO] [100/261] sub-C0683/sub-C0683_ses-varying-durations.nwb: OK
+2026-12-13 05:05:08,567 [    INFO] [101/261] sub-C4793/sub-C4793_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:11,074 [    INFO] [102/261] sub-B8821/sub-B8821_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:11,121 [    INFO] [103/261] sub-C3017/sub-C3017_ses-varying-durations.nwb: OK
+2026-12-13 05:05:18,057 [    INFO] [104/261] sub-C3018/sub-C3018_ses-varying-durations.nwb: OK
+2026-12-13 05:05:20,626 [    INFO] [105/261] sub-C3018/sub-C3018_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:20,859 [    INFO] [106/261] sub-C3017/sub-C3017_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:21,962 [    INFO] [107/261] sub-C0683/sub-C0683_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:22,221 [    INFO] [108/261] sub-C2618/sub-C2618_ses-varying-durations.nwb: OK
+2026-12-13 05:05:23,868 [    INFO] [109/261] sub-C5006/sub-C5006_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:25,956 [    INFO] [110/261] sub-C2618/sub-C2618_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:33,206 [    INFO] [111/261] sub-B8677/sub-B8677_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:33,935 [    INFO] [112/261] sub-C3762/sub-C3762_ses-varying-durations.nwb: OK
+2026-12-13 05:05:34,054 [    INFO] [113/261] sub-C4615/sub-C4615_ses-varying-durations.nwb: OK
+2026-12-13 05:05:35,373 [    INFO] [114/261] sub-B8677/sub-B8677_ses-varying-durations.nwb: OK
+2026-12-13 05:05:38,314 [    INFO] [115/261] sub-C2658/sub-C2658_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:38,956 [    INFO] [116/261] sub-C4615/sub-C4615_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:39,309 [    INFO] [117/261] sub-C3762/sub-C3762_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:43,701 [    INFO] [118/261] sub-C4279/sub-C4279_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:44,817 [    INFO] [119/261] sub-C4551/sub-C4551_ses-varying-durations.nwb: OK
+2026-12-13 05:05:45,581 [    INFO] [120/261] sub-C4279/sub-C4279_ses-varying-durations.nwb: OK
+2026-12-13 05:05:46,277 [    INFO] [121/261] sub-C4551/sub-C4551_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:49,669 [    INFO] [122/261] sub-C4254/sub-C4254_ses-varying-durations.nwb: OK
+2026-12-13 05:05:52,657 [    INFO] [123/261] sub-B7532/sub-B7532_ses-varying-durations.nwb: OK
+2026-12-13 05:05:55,097 [    INFO] [124/261] sub-C4254/sub-C4254_ses-varying-frequencies.nwb: OK
+2026-12-13 05:05:55,747 [    INFO] [125/261] sub-C5112/sub-C5112_ses-varying-durations.nwb: OK
+2026-12-13 05:05:57,792 [    INFO] [126/261] sub-C6454/sub-C6454_ses-varying-durations.nwb: OK
+2026-12-13 05:05:59,596 [    INFO] [127/261] sub-C5112/sub-C5112_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:00,858 [    INFO] [128/261] sub-B7532/sub-B7532_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:01,112 [    INFO] [129/261] sub-C4708/sub-C4708_ses-varying-durations.nwb: OK
+2026-12-13 05:06:01,565 [    INFO] [130/261] sub-C6454/sub-C6454_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:08,134 [    INFO] [131/261] sub-C4100/sub-C4100_ses-varying-durations.nwb: OK
+2026-12-13 05:06:10,560 [    INFO] [132/261] sub-C4708/sub-C4708_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:10,906 [    INFO] [133/261] sub-C4100/sub-C4100_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:13,324 [    INFO] [134/261] sub-C0176/sub-C0176_ses-varying-durations.nwb: OK
+2026-12-13 05:06:13,785 [    INFO] [135/261] sub-C5367/sub-C5367_ses-varying-durations.nwb: OK
+2026-12-13 05:06:18,136 [    INFO] [136/261] sub-C8299/sub-C8299_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:18,533 [    INFO] [137/261] sub-C5367/sub-C5367_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:19,647 [    INFO] [138/261] sub-C8299/sub-C8299_ses-varying-durations.nwb: OK
+2026-12-13 05:06:20,365 [    INFO] [139/261] sub-C0176/sub-C0176_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:22,070 [    INFO] [140/261] sub-C8298/sub-C8298_ses-varying-durations.nwb: OK
+2026-12-13 05:06:24,220 [    INFO] [141/261] sub-C5992/sub-C5992_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:06:25,559 [    INFO] [142/261] sub-C8298/sub-C8298_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:28,750 [    INFO] [143/261] sub-C5992/sub-C5992_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:06:32,849 [    INFO] [144/261] sub-C7248/sub-C7248_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:06:32,880 [    INFO] [145/261] sub-B8429/sub-B8429_ses-varying-durations.nwb: OK
+2026-12-13 05:06:37,760 [    INFO] [146/261] sub-B8370/sub-B8370_ses-varying-durations.nwb: OK
+2026-12-13 05:06:38,404 [    INFO] [147/261] sub-C7248/sub-C7248_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:06:40,020 [    INFO] [148/261] sub-C2454/sub-C2454_ses-varying-durations.nwb: OK
+2026-12-13 05:06:41,458 [    INFO] [149/261] sub-C2454/sub-C2454_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:41,729 [    INFO] [150/261] sub-B8429/sub-B8429_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:42,739 [    INFO] [151/261] sub-C7244/sub-C7244_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:06:42,784 [    INFO] [152/261] sub-B8370/sub-B8370_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:47,156 [    INFO] [153/261] sub-C7244/sub-C7244_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:06:54,650 [    INFO] [154/261] sub-C9338/sub-C9338_ses-varying-durations.nwb: OK
+2026-12-13 05:06:55,256 [    INFO] [155/261] sub-C2450/sub-C2450_ses-varying-durations.nwb: OK
+2026-12-13 05:06:55,822 [    INFO] [156/261] sub-C3163/sub-C3163_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:56,319 [    INFO] [157/261] sub-C4608/sub-C4608_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:56,577 [    INFO] [158/261] sub-C4608/sub-C4608_ses-varying-durations.nwb: OK
+2026-12-13 05:06:57,418 [    INFO] [159/261] sub-C3021/sub-C3021_ses-varying-durations.nwb: OK
+2026-12-13 05:06:57,640 [    INFO] [160/261] sub-C9338/sub-C9338_ses-varying-frequencies.nwb: OK
+2026-12-13 05:06:58,540 [    INFO] [161/261] sub-C2450/sub-C2450_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:07,633 [    INFO] [162/261] sub-B8612/sub-B8612_ses-varying-durations.nwb: OK
+2026-12-13 05:07:09,698 [    INFO] [163/261] sub-C3021/sub-C3021_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:10,898 [    INFO] [164/261] sub-C4795/sub-C4795_ses-varying-durations.nwb: OK
+2026-12-13 05:07:11,099 [    INFO] [165/261] sub-C3760/sub-C3760_ses-varying-durations.nwb: OK
+2026-12-13 05:07:12,569 [    INFO] [166/261] sub-C5007/sub-C5007_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:13,876 [    INFO] [167/261] sub-C4795/sub-C4795_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:13,979 [    INFO] [168/261] sub-C3760/sub-C3760_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:16,619 [    INFO] [169/261] sub-C6900/sub-C6900_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:07:17,707 [    INFO] [170/261] sub-B8612/sub-B8612_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:19,015 [    INFO] [171/261] sub-C4101/sub-C4101_ses-varying-durations.nwb: OK
+2026-12-13 05:07:20,523 [    INFO] [172/261] sub-C6900/sub-C6900_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:07:29,410 [    INFO] [173/261] sub-C5964/sub-C5964_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:07:29,440 [    INFO] [174/261] sub-C5964/sub-C5964_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:07:32,310 [    INFO] [175/261] sub-B8369/sub-B8369_ses-varying-durations.nwb: OK
+2026-12-13 05:07:33,141 [    INFO] [176/261] sub-C5964/sub-C5964_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:07:33,561 [    INFO] [177/261] sub-C4101/sub-C4101_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:33,905 [    INFO] [178/261] sub-C5964/sub-C5964_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:07:35,136 [    INFO] [179/261] sub-C4407/sub-C4407_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:37,825 [    INFO] [180/261] sub-B8369/sub-B8369_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:39,438 [    INFO] [181/261] sub-C4407/sub-C4407_ses-varying-durations.nwb: OK
+2026-12-13 05:07:43,849 [    INFO] [182/261] sub-C3043/sub-C3043_ses-varying-durations.nwb: OK
+2026-12-13 05:07:47,779 [    INFO] [183/261] sub-C0925/sub-C0925_ses-varying-durations.nwb: OK
+2026-12-13 05:07:49,837 [    INFO] [184/261] sub-C3016/sub-C3016_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:49,947 [    INFO] [185/261] sub-C3016/sub-C3016_ses-varying-durations.nwb: OK
+2026-12-13 05:07:50,489 [    INFO] [186/261] sub-C0679/sub-C0679_ses-varying-durations.nwb: OK
+2026-12-13 05:07:51,006 [    INFO] [187/261] sub-C3043/sub-C3043_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:53,186 [    INFO] [188/261] sub-C0925/sub-C0925_ses-varying-frequencies.nwb: OK
+2026-12-13 05:07:57,293 [    INFO] [189/261] sub-C5906/sub-C5906_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:07:57,914 [    INFO] [190/261] sub-C5906/sub-C5906_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:07:58,233 [    INFO] [191/261] sub-C0679/sub-C0679_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:03,519 [    INFO] [192/261] sub-B7616/sub-B7616_ses-varying-durations.nwb: OK
+2026-12-13 05:08:05,665 [    INFO] [193/261] sub-C9339/sub-C9339_ses-varying-durations.nwb: OK
+2026-12-13 05:08:05,838 [    INFO] [194/261] sub-C4217/sub-C4217_ses-varying-durations.nwb: OK
+2026-12-13 05:08:08,316 [    INFO] [195/261] sub-C6455/sub-C6455_ses-varying-durations.nwb: OK
+2026-12-13 05:08:08,780 [    INFO] [196/261] sub-C9339/sub-C9339_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:11,008 [    INFO] [197/261] sub-B7616/sub-B7616_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:12,207 [    INFO] [198/261] sub-C4217/sub-C4217_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:13,098 [    INFO] [199/261] sub-C6455/sub-C6455_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:13,382 [    INFO] [200/261] sub-B7514/sub-B7514_ses-varying-durations.nwb: OK
+2026-12-13 05:08:22,749 [    INFO] [201/261] sub-C4871/sub-C4871_ses-varying-durations.nwb: OK
+2026-12-13 05:08:23,596 [    INFO] [202/261] sub-B7514/sub-B7514_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:24,627 [    INFO] [203/261] sub-B9266/sub-B9266_ses-varying-durations.nwb: OK
+2026-12-13 05:08:24,872 [    INFO] [204/261] sub-C1496/sub-C1496_ses-varying-durations.nwb: OK
+2026-12-13 05:08:27,597 [    INFO] [205/261] sub-C4871/sub-C4871_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:30,133 [    INFO] [206/261] sub-B9266/sub-B9266_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:31,976 [    INFO] [207/261] sub-C1496/sub-C1496_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:32,820 [    INFO] [208/261] sub-B8569/sub-B8569_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:32,974 [    INFO] [209/261] sub-B8569/sub-B8569_ses-varying-durations.nwb: OK
+2026-12-13 05:08:33,781 [    INFO] [210/261] sub-C4562/sub-C4562_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:42,071 [    INFO] [211/261] sub-C4562/sub-C4562_ses-varying-durations.nwb: OK
+2026-12-13 05:08:42,615 [    INFO] [212/261] sub-C4251/sub-C4251_ses-varying-durations.nwb: OK
+2026-12-13 05:08:43,459 [    INFO] [213/261] sub-C5113/sub-C5113_ses-varying-durations.nwb: OK
+2026-12-13 05:08:44,267 [    INFO] [214/261] sub-C3015/sub-C3015_ses-varying-durations.nwb: OK
+2026-12-13 05:08:47,025 [    INFO] [215/261] sub-C5113/sub-C5113_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:47,178 [    INFO] [216/261] sub-C4565/sub-C4565_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:47,478 [    INFO] [217/261] sub-C4251/sub-C4251_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:48,930 [    INFO] [218/261] sub-C3015/sub-C3015_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:53,182 [    INFO] [219/261] sub-C4550/sub-C4550_ses-varying-durations.nwb: OK
+2026-12-13 05:08:54,041 [    INFO] [220/261] sub-C4565/sub-C4565_ses-varying-durations.nwb: OK
+2026-12-13 05:08:55,253 [    INFO] [221/261] sub-C4550/sub-C4550_ses-varying-frequencies.nwb: OK
+2026-12-13 05:08:58,507 [    INFO] [222/261] sub-C6902/sub-C6902_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:08:59,917 [    INFO] [223/261] sub-C4977/sub-C4977_ses-varying-durations.nwb: OK
+2026-12-13 05:09:00,916 [    INFO] [224/261] sub-C2619/sub-C2619_ses-varying-durations.nwb: OK
+2026-12-13 05:09:04,482 [    INFO] [225/261] sub-C6902/sub-C6902_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:09:04,558 [    INFO] [226/261] sub-C2619/sub-C2619_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:08,599 [    INFO] [227/261] sub-C4977/sub-C4977_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:10,004 [    INFO] [228/261] sub-C5008/sub-C5008_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:10,490 [    INFO] [229/261] sub-C0177/sub-C0177_ses-varying-durations.nwb: OK
+2026-12-13 05:09:11,459 [    INFO] [230/261] sub-C4561/sub-C4561_ses-varying-durations.nwb: OK
+2026-12-13 05:09:14,069 [    INFO] [231/261] sub-C0177/sub-C0177_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:17,102 [    INFO] [232/261] sub-C6901/sub-C6901_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:09:18,511 [    INFO] [233/261] sub-C4561/sub-C4561_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:20,316 [    INFO] [234/261] sub-C6901/sub-C6901_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:09:20,912 [    INFO] [235/261] sub-C6901/sub-C6901_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:09:24,122 [    INFO] [236/261] sub-C6901/sub-C6901_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:09:26,091 [    INFO] [237/261] sub-C5966/sub-C5966_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:09:26,695 [    INFO] [238/261] sub-C5966/sub-C5966_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:09:26,732 [    INFO] [239/261] sub-C5966/sub-C5966_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:09:30,657 [    INFO] [240/261] sub-C6612/sub-C6612_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:09:32,913 [    INFO] [241/261] sub-C5966/sub-C5966_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:09:33,802 [    INFO] [242/261] sub-C6612/sub-C6612_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:09:36,702 [    INFO] [243/261] sub-C6612/sub-C6612_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:09:38,642 [    INFO] [244/261] sub-C5368/sub-C5368_ses-varying-durations.nwb: OK
+2026-12-13 05:09:39,393 [    INFO] [245/261] sub-C7249/sub-C7249_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:09:39,890 [    INFO] [246/261] sub-C6612/sub-C6612_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:09:41,467 [    INFO] [247/261] sub-C7249/sub-C7249_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:09:45,740 [    INFO] [248/261] sub-B8627/sub-B8627_ses-varying-durations.nwb: OK
+2026-12-13 05:09:46,010 [    INFO] [249/261] sub-C5368/sub-C5368_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:51,153 [    INFO] [250/261] sub-C3565/sub-C3565_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:51,441 [    INFO] [251/261] sub-C4280/sub-C4280_ses-varying-durations.nwb: OK
+2026-12-13 05:09:53,637 [    INFO] [252/261] sub-B8627/sub-B8627_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:53,947 [    INFO] [253/261] sub-C4280/sub-C4280_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:54,056 [    INFO] [254/261] sub-C7245/sub-C7245_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:09:56,074 [    INFO] [255/261] sub-C4560/sub-C4560_ses-varying-frequencies.nwb: OK
+2026-12-13 05:09:56,496 [    INFO] [256/261] sub-C7245/sub-C7245_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:09:56,565 [    INFO] [257/261] sub-C4560/sub-C4560_ses-varying-durations.nwb: OK
+2026-12-13 05:10:01,477 [    INFO] [258/261] sub-C6299/sub-C6299_ses-varying-durations-SNc.nwb: OK
+2026-12-13 05:10:02,140 [    INFO] [259/261] sub-C6299/sub-C6299_ses-varying-durations-DLS.nwb: OK
+2026-12-13 05:10:03,890 [    INFO] [260/261] sub-C6299/sub-C6299_ses-varying-frequencies-SNc.nwb: OK
+2026-12-13 05:10:04,426 [    INFO] [261/261] sub-C6299/sub-C6299_ses-varying-frequencies-DLS.nwb: OK
+2026-12-13 05:10:05,863 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 261
+By severity:
+  INFO: 261
+By validator:
+  dandi: 261
+By standard:
+  DANDI-LAYOUT: 261
+2026-12-13 05:10:05,864 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.01.36Z-4147.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 05:10:06,658 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.10.06Z-61934.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001528/001528/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001528/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T05:10:11+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001528 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001528 --output ./derivatives bash './code/run.sh' '.' '001528' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001528/draft/dandiset.yaml?versionId=BnvK_0Ff6dIx78YZfQnHsLg670bDntwr'
+Log files location: ./logs/duct_
+Wall Clock Time: 521.310 sec
+Memory Peak Usage (RSS): 4.2 GB
+Memory Average Usage (RSS): 2.8 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 174.9 GB
+Memory Peak Percentage: 24.40%
+Memory Average Percentage: 15.84%
+CPU Peak Usage: 508.90%
+Average CPU Usage: 334.49%
+
